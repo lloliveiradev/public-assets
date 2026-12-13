@@ -2,9 +2,9 @@
 title: Posgrado en Ciencia de Datos e IA
 ---
 
-En agosto de 2026, empecé en tecnología porque un montón de hojas de cálculo no se comunicaban entre sí y se perdían datos en el camino. Construí mi primer sistema para resolverlo y, desde entonces, los datos pasaron a ser el centro de mi trabajo.
+Empecé en tecnología porque un montón de hojas de cálculo no se comunicaban entre sí y se perdían datos en el camino. Construí mi primer sistema para resolverlo y, desde entonces, los datos pasaron a ser el centro de mi trabajo.
 
-Ahora decidí dar un paso que venía postergando hace tiempo: empecé un posgrado en Ciencia de Datos e Inteligencia Artificial en UNINTER.
+En agosto de 2026, decidí dar un paso que venía postergando hace tiempo: empecé un posgrado en Ciencia de Datos e Inteligencia Artificial en UNINTER.
 
 Una cosa es saber guardar, organizar y consultar el dato rápido. Otra es extraer de él predicción, patrón y decisión. Quiero juntar las dos.
 
