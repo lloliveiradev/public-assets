@@ -3,12 +3,12 @@ title: Pós-graduação em Ciência de Dados e IA
 date: 2026-11-13
 tags: [estudos, pos-graduacao, ciencia-de-dados, inteligencia-artificial, uninter]
 links:
-    linkedin: https://www.linkedin.com/posts/leo-oliveira-lldev_ciaeanciadedados-inteligaeanciaartificial-share-7524856376334901250-W8bp/?rcm=ACoAACW2OXMB7SQUebBNO9BuFzbRC8cniLp8jwA
+    linkedin: https://www.linkedin.com/posts/leo-oliveira-lldev_ciaeanciadedados-inteligaeanciaartificial-share-7524856376334901250-W8bp/
 ---
 
 Eu comecei na área de tecnologia porque um monte de planilhas não conversavam entre si e dados se perdiam ao longo do caminho. Construí meu primeiro sistema para resolver isso e, desde então, os dados viraram o centro do meu trabalho.
 
-Em agosto de 2026, decidi dar um passo que eu adiava há tempo: comecei uma pós em Ciência de Dados e Inteligência Artificial na UNINTER.
+Em agosto de 2026, decidi dar um passo que eu adiava há tempo: comecei uma pós em Ciência de Dados e Inteligência Artificial na [UNINTER](https://www.linkedin.com/school/grupo-uninter).
 
 Uma coisa é saber guardar, organizar e consultar o dado rápido. Outra é extrair dele previsão, padrão e decisão. Quero juntar as duas.
 
